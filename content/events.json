@@ -5,28 +5,10 @@
     "headline": "Sound in motion.",
     "videos": [
       {
-        "video": "assets/video/closeup.mp4",
-        "poster": "assets/video/closeup.jpg"
-      },
-      {
-        "video": "assets/video/drone-skyline.mp4",
-        "poster": "assets/video/drone-skyline.jpg"
-      },
-      {
-        "video": "assets/video/egg-lasers.mp4",
-        "poster": "assets/video/egg-lasers.jpg"
-      },
-      {
-        "video": "assets/video/arms-up.mp4",
-        "poster": "assets/video/arms-up.jpg"
-      },
-      {
-        "video": "assets/video/blue-hour.mp4",
-        "poster": "assets/video/blue-hour.jpg"
-      },
-      {
-        "video": "assets/video/crowd-dance.mp4",
-        "poster": "assets/video/crowd-dance.jpg"
+        "video": "assets/video/hero-w99.mp4",
+        "poster": "assets/video/hero-w99.jpg",
+        "videoMobile": "assets/video/hero-w99-mobile.mp4",
+        "posterMobile": "assets/video/hero-w99-mobile.jpg"
       }
     ]
   },

@@ -123,6 +123,8 @@ collections:
                 fields:
                   - { label: "Video (.mp4)", name: "video", widget: "file" }
                   - { label: "Still image (shown while loading)", name: "poster", widget: "image", required: false }
+                  - { label: "Phone version (vertical .mp4, optional)", name: "videoMobile", widget: "file", required: false }
+                  - { label: "Phone still image (optional)", name: "posterMobile", widget: "image", required: false }
           - label: "Philosophy"
             name: "philosophy"
             widget: "object"

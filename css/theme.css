@@ -161,3 +161,8 @@ body { background: #d6d0c3; color: var(--black); }
 /* posters stay true to their artwork (EPK cards darken photos) */
 .scard--poster > .scard__poster, .scard--poster:hover > .scard__poster { filter: none; }
 .scard--poster::after { background: linear-gradient(to top, rgba(17,24,39,.95) 0%, rgba(17,24,39,.6) 22%, rgba(17,24,39,0) 34%); }
+/* EPK links */
+.nav__epk { margin-left: auto; }
+.nav__epk + .nav__home { margin-left: 8px; }
+.epk-cta { display: flex; margin-top: clamp(32px, 5vw, 56px); }
+.epk-cta .pillbtn { flex: 0 1 auto; }

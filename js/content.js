@@ -58,7 +58,8 @@
     const hv = $('.hero__video');
     if (clips.length) {
       let k = 0;
-      const set = i => { hv.poster = clips[i].poster || ''; hv.src = clips[i].video; hv.play().catch(() => {}); };
+      const mob = matchMedia('(max-width: 760px)').matches;
+      const set = i => { const c = clips[i]; hv.poster = (mob && c.posterMobile) || c.poster || ''; hv.src = (mob && c.videoMobile) || c.video; hv.play().catch(() => {}); };
       if (clips.length > 1) hv.addEventListener('ended', () => { k = (k + 1) % clips.length; set(k); }); else hv.loop = true;
       set(0);
     }
